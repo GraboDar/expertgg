@@ -1,0 +1,4 @@
+/Users/daryagrabo/expertgg/mobile/android/app/.cxx/RelWithDebInfo/111k4f2d/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/daryagrabo/expertgg/mobile/android/app/.cxx/RelWithDebInfo/111k4f2d/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/daryagrabo/expertgg/mobile/android/app/.cxx/RelWithDebInfo/111k4f2d/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/daryagrabo/expertgg/mobile/android/app/.cxx/RelWithDebInfo/111k4f2d/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

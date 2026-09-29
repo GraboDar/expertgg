@@ -1,0 +1,6 @@
+/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/@react-native-async-storage/async-storage/android/build/generated/source/codegen/jni/CMakeLists.txt
+/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/react-native-gesture-handler/android/CMakeLists.txt
+/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt
+/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/react-native-screens/android/src/main/jni/CMakeLists.txt
+/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/react-native-vector-icons/android/build/generated/source/codegen/jni/CMakeLists.txt
+/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "RNVectorIconsSpec_autolinked_build",
+		"source" : "/tmp/claude-501/-Users-daryagrabo-expertgg/6123f401-3c2c-40b8-b23c-bfa49ee5708e/scratchpad/mobilelatest/node_modules/react-native-vector-icons/android/build/generated/source/codegen/jni"
+	}
+}

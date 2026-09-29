@@ -1,0 +1,23 @@
+node_modules/
+build/
+dist/
+.env
+.env.*
+!.env.example
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+.gradle/
+
+# React Native
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
